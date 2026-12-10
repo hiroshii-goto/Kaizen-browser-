@@ -189,7 +189,7 @@ footer {
 
 <footer>
 
-  <h2>🐉 KAISEN</h2>
+  <h2>🐉 FINAL!!</h2>
 
   This is my wishlist gift however I promise is not gonna be expensive cuz if it is just change the different price unless is okay if is like same thing but has cheap money like example cards but they are expensive like 800 and change into 318 that’s how it works hope u understand!
   - KAIZEN 
