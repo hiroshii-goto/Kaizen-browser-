@@ -6,7 +6,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>KAISEN’S WISHLIST GIFT| Temu Showcase</title>
+<title>KAIZEN’S WISHLIST GIFT| Temu Showcase</title>
 
 <style>
 
@@ -116,9 +116,9 @@ footer {
 
   <img id="pfp" class="profile"
   src="https://placehold.co/200x200/183c65/e8c878?text=K"
-  alt="KAISEN profile picture">
+  alt="KAIZEN profile picture">
 
-  <h1>🐉 KAISEN</h1>
+  <h1>🐉 KAIZEN’S</h1>
 
   <div class="subtitle">TEMU PRODUCT SHOWCASE</div>
 
@@ -132,9 +132,9 @@ footer {
 
 <main>
 
-  <h2>Featured Products</h2>
+  <h2>GIFTS THAT I REQUESTED: </h2>
 
-  <p>Discover three selected products with their descriptions and prices.</p>
+  <p>This is the gifts that I wanted for Christmas exchange!.</p>
 
   <section class="products">
 
@@ -194,7 +194,7 @@ footer {
   This is my wishlist gift however I promise is not gonna be expensive cuz if it is just change the different price unless is okay if is like same thing but has cheap money like example cards but they are expensive like 800 and change into 318 that’s how it works hope u understand!
   - KAIZEN 
 
-  <p>Personal Product Showcase</p>
+  <p>TEMU IS THE ONLY SHOP APP I KNOW…</p>
 
 </footer>
 
